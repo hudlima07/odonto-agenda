@@ -17,6 +17,11 @@ Sistema de gestão para clínicas odontológicas: agenda de atendimentos, pacien
 | **Recepcionista** | Agenda atendimentos, confirma, remarca, cancela e cadastra pacientes |
 | **Dentista** | Visualiza a agenda e conclui os atendimentos |
 
+## Estrutura do projeto
+
+- `backend/` — API REST em Java com Spring Boot (Spring Security + JWT, JPA/Hibernate e MySQL).
+- `frontend/` — interface web em React com TypeScript e Vite.
+
 ## Tecnologias
 
 - **Backend:** Java, Spring Boot, Spring Security + JWT, JPA/Hibernate, MySQL
