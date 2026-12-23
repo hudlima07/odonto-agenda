@@ -24,7 +24,7 @@ import {
 } from "lucide-react";
 import "./index.css";
 
-const API_URL = "http://localhost:8080/api";
+const API_URL = import.meta.env.VITE_API_URL || "http://localhost:8080/api";
 const TOKEN_STORAGE_KEY = "odontoagenda_jwt_token";
 const PERFIL_STORAGE_KEY = "odontoagenda_perfil";
 
