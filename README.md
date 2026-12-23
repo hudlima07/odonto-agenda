@@ -20,7 +20,7 @@ Sistema de gestão para clínicas odontológicas: agenda de atendimentos, pacien
 ## Estrutura do projeto
 
 - `backend/` — API REST em Java com Spring Boot (Spring Security + JWT, JPA/Hibernate e MySQL).
-- `frontend/` — interface web em React com TypeScript e Vite.
+- `frontend/` — interface web em React com TypeScript e Vite (porta 5173 em desenvolvimento).
 
 ## Tecnologias
 
