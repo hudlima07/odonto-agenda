@@ -2,6 +2,13 @@
 
 Sistema de gestão para clínicas odontológicas: agenda de atendimentos, pacientes, dentistas, procedimentos, colaboradores e faturamento, com controle de acesso por perfil.
 
+## Funcionalidades
+
+- **Agenda de atendimentos:** agendamento com verificação de disponibilidade do dentista, confirmação, remarcação e cancelamento.
+- **Cadastros:** pacientes, dentistas, procedimentos e colaboradores.
+- **Controle de acesso por perfil:** autenticação com JWT e permissões distintas para Administrador, Recepcionista e Dentista (detalhes abaixo).
+- **Faturamento:** acompanhamento financeiro dos atendimentos (perfil Administrador).
+
 ## Perfis de acesso
 
 | Perfil | Permissões |
@@ -27,4 +34,4 @@ Logins de demonstração criados automaticamente:
 
 ## Autor
 
-Hudson Lima — estudante de Análise e Desenvolvimento de Sistemas e desenvolvedor Java (SENAI).
+Hudson Lima — estudante de ensino superior em Análise e Desenvolvimento de Sistemas (ADS) na Cruzeiro do Sul Virtual e desenvolvedor Java (SENAI).
