@@ -88,6 +88,7 @@ public class GlobalExceptionHandler {
             Exception ex,
             HttpServletRequest request
     ) {
+        ex.printStackTrace();
         return construirResposta(
                 HttpStatus.INTERNAL_SERVER_ERROR,
                 "Erro interno inesperado no servidor.",
