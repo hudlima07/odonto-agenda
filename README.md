@@ -1,5 +1,7 @@
 # OdontoAgenda 🦷
 
+**Site online:** https://odonto-agenda-chi.vercel.app - Logins de demonstração: admin@odontoagenda.com / 123456 (admin) e recepcao@odontoagenda.com / 123456 (recepção)
+
 Sistema de gestão para clínicas odontológicas: agenda de atendimentos, pacientes, dentistas, procedimentos, colaboradores e faturamento, com controle de acesso por perfil.
 
 ## Funcionalidades
